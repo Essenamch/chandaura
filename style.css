@@ -1,0 +1,169 @@
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #6C6C6C;
+}
+
+/* HEADER */
+header {
+    background-color: #C46A4A;
+    color: rgb(128, 125, 125);
+}
+
+header h1 {
+    letter-spacing: 2px;
+}
+
+/* NAVBAR — fixed / sticky so it doesn't scroll with the page */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1030; /* above page content */
+    background-clip: padding-box; /* avoid bleed on mobile */
+    transition: box-shadow 200ms ease;
+}
+
+/* subtle shadow when navbar is overlapped (visual separation on scroll) */
+.navbar.scrolled {
+    box-shadow: 0 6px 20px rgba(11,17,32,0.12);
+}
+
+/* reserve reasonable space on very small viewports */
+@media (max-width: 480px) {
+    .navbar { padding: 8px 0; }
+}
+
+header p {
+    color: #f3f3f3;
+}
+
+/* SECTIONS */
+section {
+    background-color: #FFFFFF;
+}
+
+/* SECTION VALEURS */
+.bg-beige {
+    background-color: #F5F5F5;
+}
+
+/* CARTES */
+.card {
+    border-radius: 12px;
+}
+
+.card-body {
+    font-size: 17px;
+    color: #6C6C6C;
+}
+
+/* FOOTER */
+footer {
+    background-color: #6C6C6C;
+}
+
+.btn-terra {
+    background-color: #C46A4A;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn-terra:hover {
+    background-color: #A8563A;
+    color: white;
+}
+.btn-terra {
+    background-color: #C46A4A;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn-terra:hover {
+    background-color: #A8563A;
+    color: white;
+}
+.social-icon {
+    color: #d4af37;
+    font-size: 26px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    color: #fff;
+    transform: scale(1.2);
+}
+
+#cart-count {
+    font-size: 0.7rem;
+}
+
+/* =====================
+   VERSION MOBILE
+===================== */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        background-position: center;
+        padding: 10px 0;
+    }
+
+    .navbar-brand img {
+        height: 40px;
+    }
+
+    .navbar .nav-link {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    /* Carousel */
+    .carousel-item img {
+        height: 280px !important;
+        object-fit: cover;
+    }
+
+    /* Header */
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    /* Boutons */
+    .btn-terra {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    /* Cartes */
+    .card {
+        margin-bottom: 15px;
+    }
+
+    /* Sections */
+    section {
+        padding: 40px 15px;
+    }
+}
+.bg-beige {
+    background: linear-gradient(
+        135deg,
+        #fff8dc,
+        #e6c65c,
+        #d4af37,
+        #b89a12
+    );
+}
+
+
+

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Chandaura – Boutique</title>
+
+<!-- BOOTSTRAP CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* ===== FOND DE PAGE DORÉ ===== */
+body {
+    background: linear-gradient(
+        135deg,
+        #fff6c3,
+        #f1d24a,
+        #b89a12
+    );
+    min-height: 100vh;
+}
+
+/* ===== NAVBAR AVEC IMAGE ===== */
+.navbar {
+    background-color: #FFFFFF;
+}
+
+.navbar .nav-link {
+    color: #d3b117 !important;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: #fff3b0 !important;
+}
+
+.navbar-brand img {
+    height: 50px;
+}
+
+/* ===== TITRE SECTION ===== */
+h2 {
+    color: #6b5200;
+    font-weight: 600;
+}
+
+/* ===== CARTES PRODUITS ===== */
+.card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* ===== IMAGES ANIMÉES ===== */
+.card img {
+    transition: transform 0.6s ease;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+/* ===== BOUTON DORÉ ===== */
+.btn-terra {
+    background-color: #d4af37;
+    color: #000;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-terra:hover {
+    background-color: #b89a12;
+    color: #fff;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: rgba(0, 0, 0, 0.85);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">
+        <img src="photos/logo.png" alt="Chandaura">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#apropos">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="boutique.html">Boutique</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <li class="nav-item position-relative">
+          <a class="nav-link" href="panier.html">
+            Panier
+            <span id="cart-count"
+              class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+              0
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- SECTION BOUTIQUE -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Notre Collection</h2>
+    <div class="row g-4">
+
+      <!-- EXEMPLE PRODUIT (les autres restent identiques) -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="photos/café.jpeg" class="card-img-top" alt="Bougie Café">
+          <div class="card-body text-center">
+            <h5 class="card-title">Bougie parfumée</h5>
+            <p class="card-text">Parfum café & chocolat</p>
+            <p class="fw-bold">6000 FCFA</p>
+            <button class="btn btn-terra add-to-cart" data-name="Bougie parfumée" data-price="6000">Ajouter au panier</button>
+          </div>
+        </div>
+      </div>
+
+      <!--  Les autres produits gardent la même structure -->
+      
+       <!-- Produit 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/transp.jpeg" class="card-img-top" alt="Bougie Lavande">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie Transparente</h5>
+                            
+                            <p class="fw-bold">10000 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie Transparente" data-price="10000">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/bougie4.jpeg" class="card-img-top" alt="Bougie Ambre">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie Douce romance</h5>
+                            
+                            <p class="fw-bold">8000 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie Douce romance" data-price="8000">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Produit 4 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/deco.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie Transparente avec déco</h5>
+                            
+                            <p class="fw-bold">8000 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie Transparente avec déco" data-price="8000">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+
+                  <!-- Produit 5 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/chan.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie Chantilly </h5>
+                            
+                            <p class="fw-bold">3500 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie Chantilly" data-price="3500">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Produit 6-->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/fleur.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie La fleur </h5>
+                            
+                            <p class="fw-bold">2500 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie La fleur" data-price="2500">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Produit 7 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/gypsum.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie En contenant gypsum </h5>
+                            <p class="card-text">Nous avons différents parfums.</p>
+                             
+                            <p class="fw-bold">8000 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie En contenant gypsum" data-price="8000">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Produit 8-->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/gypse.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie En contenant à base de gypse</h5>
+                            <p class="card-text">tout type.</p>
+                             
+                            <p class="fw-bold">8000 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie En contenant gypse" data-price="8000">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Produit 9-->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/blanc.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie parfumée </h5>
+                            <p class="card-text">parfum chocolat.</p>
+                             
+                            <p class="fw-bold">5000 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie parfumée blanc" data-price="5000">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+
+                  <!-- Produit 10 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/coquille.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie parfumée coquille </h5>
+                        
+                             
+                            <p class="fw-bold">1000 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie parfumée coquille" data-price="1000">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+                
+                  <!-- Produit 11 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/buble.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie Mini buble différents occasions </h5>
+                            <p class="card-text">parfums disponible.</p>
+                             
+                            <p class="fw-bold">700 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie Mini buble" data-price="700">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Produit 12 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/rose.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie parfumée </h5>
+                            <p class="card-text">parfum chocolat.</p>
+                             
+                            <p class="fw-bold">10000 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie parfumée rose" data-price="10000">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Produit 13 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="photos/parf.jpeg" class="card-img-top" alt="Bougie Vanille">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Bougie parfumée </h5>
+                            <p class="card-text">parfum chocolat.</p>
+                             
+                            <p class="fw-bold">5000 FCFA</p>
+                            <button class="btn btn-terra add-to-cart" data-name="Bougie parfumée chocolat" data-price="5000">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#apropos">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="boutique.html">Boutique</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <li class="nav-item position-relative">
+          <a class="nav-link" href="panier.html">
+            Panier
+            <span id="cart-count"
+              class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+              0
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  <p class="mb-2">© 2026 Chandaura – Tous droits réservés</p>
+
+  <!-- Icônes réseaux sociaux -->
+  <div class="mb-2">
+    <a href="https://www.facebook.com/tonprofil" target="_blank" class="text-white me-3">
+      <i class="fab fa-facebook fa-lg"></i>
+    </a>
+    <a href="https://www.instagram.com/tonprofil" target="_blank" class="text-white me-3">
+      <i class="fab fa-instagram fa-lg"></i>
+    </a>
+    <a href="https://www.tiktok.com/@Chandaura?_t=ZM-90KNvGGPgN6" target="_blank" class="text-white me-3">
+      <i class="fab fa-tiktok fa-lg"></i>
+    </a>
+    <a href="https://wa.me/22899732829" target="_blank" class="text-white">
+      <i class="fab fa-whatsapp fa-lg"></i>
+    </a>
+  </div>
+
+  <p class="mb-0">Contact : +228 99732829</p>
+</footer>
+
+<!-- Font Awesome (pour les icônes) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        console.log("✅ Script inline dans boutique.html exécuté");
+    </script>
+
+    <!-- Injecter les produits ajoutés par l'admin — serveur d'abord, fallback localStorage -->
+    <script>
+    (async function(){
+      const STORAGE_KEY = 'bougies_products_v1';
+      function escapeHtml(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+      const row = document.querySelector('.row.g-4');
+      if (!row) return;
+
+      // try server
+      let serverProducts = null;
+      try {
+        const res = await fetch('/products.json', { cache: 'no-store' });
+        if (res.ok) serverProducts = await res.json();
+      } catch (err) { /* server absent */ }
+
+      // fallback to localStorage if server not available
+      const raw = localStorage.getItem(STORAGE_KEY);
+      let localProducts = [];
+      try { localProducts = raw ? JSON.parse(raw) : []; } catch (err) { localProducts = []; }
+
+      const products = Array.isArray(serverProducts) && serverProducts.length ? serverProducts : localProducts;
+      if (!Array.isArray(products) || products.length === 0) return;
+
+      for (const p of products) {
+        const col = document.createElement('div');
+        col.className = 'col-md-4';
+        const imgSrc = escapeHtml(p.imageUrl || p.imageData || 'photos/bougie1.jpeg');
+        const title = escapeHtml(p.title || 'Produit');
+        const desc = p.description ? `<p class="card-text">${escapeHtml(p.description)}</p>` : '';
+        const priceNum = Number(p.price) || 0;
+        const priceText = priceNum ? priceNum.toLocaleString('fr-FR') + ' FCFA' : '';
+        col.innerHTML = `
+          <div class="card h-100 shadow-sm">
+            <img src="${imgSrc}" class="card-img-top" alt="${title}">
+            <div class="card-body text-center">
+              <h5 class="card-title">${title}</h5>
+              ${desc}
+              <p class="fw-bold">${priceText}</p>
+              <button class="btn btn-terra add-to-cart" data-name="${title}" data-price="${priceNum}">Ajouter au panier</button>
+            </div>
+          </div>`;
+        row.insertAdjacentElement('afterbegin', col);
+      }
+
+      // if server provided products, keep a local copy so admin UI remains in sync when offline
+      if (Array.isArray(serverProducts) && serverProducts.length) {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(serverProducts)); } catch (err) { /* ignore */ }
+      }
+    })();
+    </script>
+
+    <!-- SCRIPT PANIER -->
+    <script src="panier.js"></script>
+    
+    <script>
+        console.log("✅ Script après panier.js");
+    </script>
